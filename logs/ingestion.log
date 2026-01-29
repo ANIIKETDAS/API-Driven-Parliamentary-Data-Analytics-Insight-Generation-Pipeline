@@ -1,0 +1,15 @@
+2026-01-28 17:54:45,711-INFO-Ingestingall_members_df.csv in db 
+2026-01-28 17:54:46,737-INFO-Ingestingexploded_df.csv in db 
+2026-01-28 17:54:46,791-INFO-Ingestingmember_df.csv in db 
+2026-01-28 17:54:46,834-INFO----------------Ingestion Complete-------------------
+2026-01-28 17:54:46,834-INFO-
+Total time taken :0.021073838075002033 minutes
+2026-01-28 18:05:04,439-INFO-Ingestingall_members_df.csv in db 
+2026-01-28 18:05:05,928-INFO-Ingestingexploded_df.csv in db 
+2026-01-28 18:05:06,423-INFO-Ingestingmember_df.csv in db 
+2026-01-28 18:05:14,991-INFO----------------Ingestion Complete-------------------
+2026-01-28 18:05:14,992-INFO-
+Total time taken :0.18106379906336467 minutes
+2026-01-29 00:20:43,493-ERROR-No such comm target registered: jupyter.widget.control
+2026-01-29 00:20:43,515-WARNING-No such comm: 3f59f217-9a67-405f-b174-34aea8ae402e
+2026-01-29 00:20:43,516-DEBUG-Current comms: []
